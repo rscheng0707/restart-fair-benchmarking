@@ -142,9 +142,4 @@ See `code/BUILD_IOH.md` for the full build procedure. IOHexperimenter is not ven
 
 ---
 
-## Minting the DOI
 
-1. Push to GitHub and tag a release, e.g. `v1.0-icmlsc2027`.
-2. Enable the repository in Zenodo (Account → GitHub → toggle the repo on) **before** tagging. Zenodo only captures releases created after the toggle, so tagging first means re-tagging.
-3. Collect the DOI badge Zenodo issues and paste it at the top of this file.
-4. Put the **concept DOI** — the one that always resolves to the newest version — in the paper, not the version DOI. If the data is ever corrected, the paper's link stays valid.
